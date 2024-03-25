@@ -1,4 +1,3 @@
-Welcome to the Profile wiki!
 Website Overview
 This website is a design portfolio that showcases Meitong’s personal works and projects. The site includes multiple sections such as introduction, works, concept, and contact information.
 
